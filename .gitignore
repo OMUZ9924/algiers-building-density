@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+data/
+outputs/
+*.tif
+*.geojson
+.ipynb_checkpoints/
+dist/
+*.egg-info/
+.DS_Store
